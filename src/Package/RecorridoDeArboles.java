@@ -93,7 +93,7 @@ public class RecorridoDeArboles {
 
         // Imprimimos toda la tabla
         for (int f = 0; f < n; f++) {
-            // Imprime el otro recorrido a la izqierda (con una rayita para que se vea bien la tabla)
+            // Imprime el otro recorrido a la izqierda con una rayita para que se vea bien la tabla
             System.out.printf("%-5s| ", Fila[f]);
             
             // Lmprime lo que hay en las filas
